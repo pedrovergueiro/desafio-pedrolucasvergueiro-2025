@@ -1,8 +1,8 @@
 # Abrigo de Animais — Desafio Azure
 
-Solução que desenvolvi para um desafio de programação em JavaScript, simulando um sistema de gerenciamento de abrigo de animais.
+Solução em JavaScript pra um desafio de programação da plataforma Azure. O sistema simula o gerenciamento de um abrigo de animais — cadastro, adoção e controle.
 
-Foi minha primeira experiência com Azure DevOps. A parte mais interessante foi aprender como submeter código via um repositório externo — diferente do fluxo normal com GitHub.
+Primeira vez que trabalhei com Azure DevOps. O fluxo de baixar a estrutura, resolver e submeter via repositório foi diferente do que estou acostumado com GitHub.
 
 ## Stack
 JavaScript
